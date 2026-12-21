@@ -11,6 +11,18 @@ public final class STtsUtterance: Identifiable {
 
     init(id: Int, text: String) { self.id = id; self.text = text }
 
+    /// A line of an app's own engine (`STts.utter` must return one): a fresh id, unique in the app beside every other
+    /// engine's lines. The engine reports what becomes of it with `report(_:)` and gives the same id in its events.
+    public convenience init(text: String) { self.init(id: UtteranceTracker.nextId(), text: text) }
+
+    /// For an app's own engine: the line `started` (at most once, before its end), then exactly one of `done`,
+    /// `interrupted`, `error`. Later reports, and `started` after any state, are ignored (DESIGN T8).
+    public func report(_ s: STtsState) {
+        if let current = state, current.ended { return }
+        if s == .started && state != nil { return }
+        set(s)
+    }
+
     /// How the line ended: `.done`, `.interrupted` or `.error` (at once when it already did).
     public func done() async -> STtsState {
         if let s = state, s.ended { return s }

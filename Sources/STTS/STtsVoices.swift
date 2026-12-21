@@ -31,7 +31,7 @@ public enum STtsVoices {
         let name = voice.name
         let lower = name.lowercased()
         if novelty.contains(where: { lower == $0 || lower.hasPrefix($0 + " ") || lower.hasPrefix($0 + " (") }) { return nil }
-        if voice.features.contains("notInstalled") || voice.features.contains("novelty") { return nil }
+        if voice.features.contains("notInstalled") || voice.features.contains("novelty") || voice.features.contains("personal") { return nil }
         if !allowNetwork, voice.networkRequired { return nil }
         let wanted = speechLanguage(language)
         let lang = norm(voice.locale)
