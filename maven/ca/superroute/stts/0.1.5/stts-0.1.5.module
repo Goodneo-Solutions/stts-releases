@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ca.superroute",
+    "module": "stts",
+    "version": "0.1.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "stts-0.1.5.aar",
+          "url": "stts-0.1.5.aar",
+          "size": 91732,
+          "sha512": "243d6510fcbed92c59edb3e2d9410a51c326943799bd01ee08bc90791194644a2567e655a693bf9afc227cf2d6d083b279532b802b8295d3a2f180dae9953da4",
+          "sha256": "ed2e7011abc2525438607db157cb604070a3c69c0ef84b4b74eb8117251790fd",
+          "sha1": "977f623b06e4535c3fc8193135065c782c665318",
+          "md5": "fbb0dfcfad315ddf66d1df6dd5dc3bdb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "stts-0.1.5.aar",
+          "url": "stts-0.1.5.aar",
+          "size": 91732,
+          "sha512": "243d6510fcbed92c59edb3e2d9410a51c326943799bd01ee08bc90791194644a2567e655a693bf9afc227cf2d6d083b279532b802b8295d3a2f180dae9953da4",
+          "sha256": "ed2e7011abc2525438607db157cb604070a3c69c0ef84b4b74eb8117251790fd",
+          "sha1": "977f623b06e4535c3fc8193135065c782c665318",
+          "md5": "fbb0dfcfad315ddf66d1df6dd5dc3bdb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "stts-0.1.5-sources.jar",
+          "url": "stts-0.1.5-sources.jar",
+          "size": 17587,
+          "sha512": "a82510b8049b3b81eaf993ca87b7f4bb824ce2b18519f572fd3c5c6bd97a69dfafefae6ee7fd1faa213f4ca98ae687a8690bef48f81bb6b14036134ab52f8a46",
+          "sha256": "10553d9fadd83cca58a97766dafb258cea4928755a39e45f0e44ec3b3d4c670b",
+          "sha1": "65a1e4b65e3f710893f01592d13c2f4aaf2fff8d",
+          "md5": "9f53e3fb65a45001699f28b40949cbc2"
+        }
+      ]
+    }
+  ]
+}
