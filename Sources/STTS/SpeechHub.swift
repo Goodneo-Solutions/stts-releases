@@ -101,6 +101,7 @@ final class SpeechHub {
         if interrupt { cutAll() }
         let idle = open.isEmpty
         open[line.id] = Entry(owner: owner, purpose: purpose, audioSession: audioSession)
+        if audioSession { STtsBackground.check(purpose) }
         if audioSession, let p = rule.lineGiven(purpose, idle: idle) { session.activate(p) }
         backend.speak(line)
     }
